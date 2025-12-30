@@ -17,7 +17,7 @@
 
 | Chapter | Description |
 |---------|-------------|
-| [01 - Concepts](en/01-concepts.md) | What is a Tiling WM? What is Stow? |
+| [01 - Concepts](https://github.com/Sampirer/arch-docs/blob/main/en/01-concepts.md) | What is a Tiling WM? What is Stow? |
 | [02 - Installation](en/02-installation.md) | Using the arch-install script |
 | [03 - First Boot](en/03-first-boot.md) | What to do after installation |
 | [04 - Qtile Basics](en/04-qtile.md) | Keybindings, layouts, customization |
